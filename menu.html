@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delicious Bites — Menu</title>
+
+  <!-- ① Lien vers la feuille de style externe -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+
+  <nav class="navbar" aria-label="Navigation principale">
+    <ul class="navbar__list">
+      <li class="navbar__item">
+        <a href="#entrees"  class="navbar__link navbar__link--active">Entrées</a>
+      </li>
+      <li class="navbar__item navbar__separator" aria-hidden="true"></li>
+      <li class="navbar__item">
+        <a href="#plats"    class="navbar__link">Plats</a>
+      </li>
+      <li class="navbar__item navbar__separator" aria-hidden="true"></li>
+      <li class="navbar__item">
+        <a href="#desserts" class="navbar__link">Desserts</a>
+      </li>
+      <li class="navbar__item navbar__separator" aria-hidden="true"></li>
+      <li class="navbar__item">
+        <a href="contact.html" class="navbar__link">Réservations</a>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- =========================================================
+       HEADER
+       ========================================================= -->
+  <header class="site-header">
+    <span class="site-header__icon" aria-hidden="true">🍽</span>
+    <h1 class="site-header__title">Delicious <span>Bites</span></h1>
+    <p class="site-header__subtitle">Cuisine fraîche · Saveurs authentiques · Ambiance chaleureuse</p>
+    <span class="site-header__badge">Ouvert 7j/7 · 12h–23h</span>
+  </header>
+
+  <!-- =========================================================
+       MAIN
+       ========================================================= -->
+  <main class="menu-main">
+
+    <!-- ── Entrées ── -->
+    <section id="entrees" aria-labelledby="titre-entrees">
+      <div class="section-header">
+        <span class="section-header__icon" aria-hidden="true">🥗</span>
+        <h2 class="section-header__title" id="titre-entrees">Entrées</h2>
+        <span class="section-header__line" aria-hidden="true"></span>
+        <span class="section-header__count">5 plats</span>
+      </div>
+      <ul class="menu-list">
+
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <strong class="menu-item__name">
+              Caprese Salad
+              <span class="menu-item__badge badge--nouveau">Nouveau</span>
+            </strong>
+            <p class="menu-item__desc">Tomates fraîches, mozzarella et basilic, nappés d'un filet de glace balsamique.</p>
+          </div>
+          <div class="menu-item__right">
+            <span class="menu-item__price">9 €</span>
+          </div>
+        </li>
+
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <strong class="menu-item__name">
+              Caesar Salad
+              <span class="menu-item__badge badge--populaire">Populaire</span>
+            </strong>
+            <p class="menu-item__desc">Laitue croquante, croûtons dorés, parmesan râpé, vinaigrette au citron et moutarde de Dijon.</p>
+          </div>
+          <div class="menu-item__right">
+            <span class="menu-item__price">10 €</span>
+          </div>
+        </li>
+
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <strong class="menu-item__name">Avocado Deviled Egg Salad</strong>
+            <p class="menu-item__desc">Œufs durs, avocat crémeux, jus de citron vert et parmesan.</p>
+          </div>
+          <div class="menu-item__right">
+            <span class="menu-item__price">11 €</span>
+          </div>
+        </li>
+
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <strong class="menu-item__name">Bruschetta Tomate-Basilic</strong>
+            <p class="menu-item__desc">Pain grillé à l'ail, tomates confites, basilic frais et huile d'olive extra-vierge.</p>
+          </div>
+          <div class="menu-item__right">
+            <span class="menu-item__price">8 €</span>
+          </div>
+        </li>
+
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <strong class="menu-item__name">Soupe à l'Oignon Gratinée</strong>
+            <p class="menu-item__desc">Oignons caramélisés mijotés dans un bouillon de bœuf corsé, gratinés au fromage gruyère.</p>
+          </div>
+          <div class="menu-item__right">
+            <span class="menu-item__price">9 €</span>
+          </div>
+        </li>
+
+      </ul>
+    </section>
+
+    <!-- ── Plats principaux ── -->
+    <section id="plats" aria-labelledby="titre-plats">
+      <div class="section-header">
+        <span class="section-header__icon" aria-hidden="true">🍝</span>
+        <h2 class="section-header__title" id="titre-plats">Plats Principaux</h2>
+        <span class="section-header__line" aria-hidden="true"></span>
+        <span class="section-header__count">5 plats</span>
+      </div>
+      <ul class="menu-list">
+
+        <li class="menu-item menu-item--featured">
+          <div class="menu-item__info">
+            <strong class="menu-item__name">
+              Grilled Salmon
+              <span class="menu-item__badge badge--chef">Spécialité du chef</span>
+            </strong>
+            <p class="menu-item__desc">Filet de saumon grillé à la perfection, servi avec une sauce beurre-citron et légumes de saison.</p>
+          </div>
+          <div class="menu-item__right">
+            <span class="menu-item__price">22 €</span>
+          </div>
+        </li>
+
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <strong class="menu-item__name">
+              Spaghetti Carbonara
+              <span class="menu-item__badge badge--populaire">Populaire</span>
+            </strong>
+            <p class="menu-item__desc">Préparé avec des œufs frais, fromage affiné, lardons fumés et poivre noir concassé.</p>
+          </div>
+          <div class="menu-item__right">
+            <span class="menu-item__price">17 €</span>
+          </div>
+        </li>
+
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <strong class="menu-item__name">Poulet aux Champignons</strong>
+            <p class="menu-item__desc">Escalopes de poulet juteuses et assaisonnées, nappées d'une sauce légère aux champignons.</p>
+          </div>
+          <div class="menu-item__right">
+            <span class="menu-item__price">19 €</span>
+          </div>
+        </li>
+
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <strong class="menu-item__name">Entrecôte Grillée</strong>
+            <p class="menu-item__desc">300 g de bœuf Angus grillé, servi avec frites maison et sauce au poivre vert.</p>
+          </div>
+          <div class="menu-item__right">
+            <span class="menu-item__price">28 €</span>
+          </div>
+        </li>
+
+        <li class="menu-item menu-item--featured">
+          <div class="menu-item__info">
+            <strong class="menu-item__name">
+              Risotto aux Truffes
+              <span class="menu-item__badge badge--chef">Spécialité du chef</span>
+            </strong>
+            <p class="menu-item__desc">Riz Arborio crémeux, parmesan, huile de truffe noire et copeaux de truffe fraîche.</p>
+          </div>
+          <div class="menu-item__right">
+            <span class="menu-item__price">24 €</span>
+          </div>
+        </li>
+
+      </ul>
+    </section>
+
+ 
+    <section id="desserts" aria-labelledby="titre-desserts">
+      <div class="section-header">
+        <span class="section-header__icon" aria-hidden="true">🍰</span>
+        <h2 class="section-header__title" id="titre-desserts">Desserts</h2>
+        <span class="section-header__line" aria-hidden="true"></span>
+        <span class="section-header__count">5 plats</span>
+      </div>
+      <ul class="menu-list">
+
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <strong class="menu-item__name">Chocolate Fondue</strong>
+            <p class="menu-item__desc">Assortiment de fruits frais et guimauves servis avec une fondue au chocolat noir intense.</p>
+          </div>
+          <div class="menu-item__right">
+            <span class="menu-item__price">13 €</span>
+          </div>
+        </li>
+
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <strong class="menu-item__name">
+              Fresh Strawberry Cake
+              <span class="menu-item__badge badge--populaire">Populaire</span>
+            </strong>
+            <p class="menu-item__desc">Gâteau moelleux garni de fraises fraîches glacées, fait maison chaque jour.</p>
+          </div>
+          <div class="menu-item__right">
+            <span class="menu-item__price">11 €</span>
+          </div>
+        </li>
+
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <strong class="menu-item__name">Mango Key Lime Cheesecake</strong>
+            <p class="menu-item__desc">Cheesecake sur croûte noix de coco-vanille, surmonté d'une mousse mangue-citron vert.</p>
+          </div>
+          <div class="menu-item__right">
+            <span class="menu-item__price">12 €</span>
+          </div>
+        </li>
+
+        <li class="menu-item">
+          <div class="menu-item__info">
+            <strong class="menu-item__name">Crème Brûlée Vanille</strong>
+            <p class="menu-item__desc">Crème onctueuse à la vanille de Madagascar, caramel craquant caramélisé à la flamme.</p>
+          </div>
+          <div class="menu-item__right">
+            <span class="menu-item__price">10 €</span>
+          </div>
+        </li>
+
+        <li class="menu-item menu-item--featured">
+          <div class="menu-item__info">
+            <strong class="menu-item__name">
+              Tiramisu Maison
+              <span class="menu-item__badge badge--chef">Spécialité du chef</span>
+            </strong>
+            <p class="menu-item__desc">Biscuits savoiards imbibés d'espresso, mascarpone aérien et cacao amer.</p>
+          </div>
+          <div class="menu-item__right">
+            <span class="menu-item__price">11 €</span>
+          </div>
+        </li>
+
+      </ul>
+    </section>
+
+  </main>
+
+
+  <footer class="site-footer">
+    <ul class="site-footer__links">
+      <li><a href="contact.html" class="site-footer__link">Réservations</a></li>
+      <li><a href="#"            class="site-footer__link">À propos</a></li>
+      <li><a href="#"            class="site-footer__link">Carte des vins</a></li>
+    </ul>
+    <p class="site-footer__copy">© 2026 Delicious Bites · Tous droits réservés</p>
+  </footer>
+
+</body>
+</html>
